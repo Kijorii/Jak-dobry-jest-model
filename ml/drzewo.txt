@@ -1,0 +1,34 @@
+|--- sym__mechanika_wysoka <= 0.50
+|   |--- sym__klimat_fantasy <= 0.50
+|   |   |--- sym__klimat_horror <= 0.50
+|   |   |   |--- sym__mechanika_srednia <= 0.50
+|   |   |   |   |--- class: Mothership
+|   |   |   |--- sym__mechanika_srednia >  0.50
+|   |   |   |   |--- class: Cyberpunk_RED
+|   |   |--- sym__klimat_horror >  0.50
+|   |   |   |--- sym__mechanika_niska <= 0.50
+|   |   |   |   |--- class: Hunter_The_Reckoning_5e
+|   |   |   |--- sym__mechanika_niska >  0.50
+|   |   |   |   |--- class: Ten_Candles
+|   |--- sym__klimat_fantasy >  0.50
+|   |   |--- sym__mechanika_niska <= 0.50
+|   |   |   |--- remainder__sredni_wiek <= 17.50
+|   |   |   |   |--- class: DnD_5e
+|   |   |   |--- remainder__sredni_wiek >  17.50
+|   |   |   |   |--- class: Warhammer_FRP_4e
+|   |   |--- sym__mechanika_niska >  0.50
+|   |   |   |--- sym__walka_nie <= 0.50
+|   |   |   |   |--- class: Mork_Borg
+|   |   |   |--- sym__walka_nie >  0.50
+|   |   |   |   |--- class: FATE_Accelerated
+|--- sym__mechanika_wysoka >  0.50
+|   |--- sym__klimat_fantasy <= 0.50
+|   |   |--- sym__klimat_sci-fi <= 0.50
+|   |   |   |--- remainder__sredni_wiek <= 17.50
+|   |   |   |   |--- class: Monster_of_the_Week
+|   |   |   |--- remainder__sredni_wiek >  17.50
+|   |   |   |   |--- class: Zew_Cthulhu
+|   |   |--- sym__klimat_sci-fi >  0.50
+|   |   |   |--- class: Starfinder_2e
+|   |--- sym__klimat_fantasy >  0.50
+|   |   |--- class: Pathfinder_2e

@@ -1,0 +1,117 @@
+{
+  "liczba_luk": 16,
+  "przypadki": [
+    {
+      "sample_id": 2,
+      "klimat": "fantasy",
+      "sredni_wiek": 10,
+      "mechanika": "srednia",
+      "walka": "tak"
+    },
+    {
+      "sample_id": 3,
+      "klimat": "fantasy",
+      "sredni_wiek": 10,
+      "mechanika": "srednia",
+      "walka": "nie"
+    },
+    {
+      "sample_id": 8,
+      "klimat": "fantasy",
+      "sredni_wiek": 11,
+      "mechanika": "srednia",
+      "walka": "tak"
+    },
+    {
+      "sample_id": 9,
+      "klimat": "fantasy",
+      "sredni_wiek": 11,
+      "mechanika": "srednia",
+      "walka": "nie"
+    },
+    {
+      "sample_id": 426,
+      "klimat": "horror",
+      "sredni_wiek": 10,
+      "mechanika": "niska",
+      "walka": "tak"
+    },
+    {
+      "sample_id": 427,
+      "klimat": "horror",
+      "sredni_wiek": 10,
+      "mechanika": "niska",
+      "walka": "nie"
+    },
+    {
+      "sample_id": 428,
+      "klimat": "horror",
+      "sredni_wiek": 10,
+      "mechanika": "srednia",
+      "walka": "tak"
+    },
+    {
+      "sample_id": 429,
+      "klimat": "horror",
+      "sredni_wiek": 10,
+      "mechanika": "srednia",
+      "walka": "nie"
+    },
+    {
+      "sample_id": 432,
+      "klimat": "horror",
+      "sredni_wiek": 11,
+      "mechanika": "niska",
+      "walka": "tak"
+    },
+    {
+      "sample_id": 433,
+      "klimat": "horror",
+      "sredni_wiek": 11,
+      "mechanika": "niska",
+      "walka": "nie"
+    },
+    {
+      "sample_id": 434,
+      "klimat": "horror",
+      "sredni_wiek": 11,
+      "mechanika": "srednia",
+      "walka": "tak"
+    },
+    {
+      "sample_id": 435,
+      "klimat": "horror",
+      "sredni_wiek": 11,
+      "mechanika": "srednia",
+      "walka": "nie"
+    },
+    {
+      "sample_id": 852,
+      "klimat": "sci-fi",
+      "sredni_wiek": 10,
+      "mechanika": "niska",
+      "walka": "tak"
+    },
+    {
+      "sample_id": 853,
+      "klimat": "sci-fi",
+      "sredni_wiek": 10,
+      "mechanika": "niska",
+      "walka": "nie"
+    },
+    {
+      "sample_id": 858,
+      "klimat": "sci-fi",
+      "sredni_wiek": 11,
+      "mechanika": "niska",
+      "walka": "tak"
+    },
+    {
+      "sample_id": 859,
+      "klimat": "sci-fi",
+      "sredni_wiek": 11,
+      "mechanika": "niska",
+      "walka": "nie"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "zbior": "trening (CV out-of-fold, 5-fold StratifiedGroupKFold)",
+  "liczba_przypadkow": 1009,
+  "best_params": {
+    "drzewo__max_depth": 6,
+    "drzewo__min_samples_leaf": 1
+  },
+  "cv_macro_f1": 0.9923,
+  "oof_accuracy": 0.995,
+  "oof_macro_f1": 0.9922,
+  "oof_balanced_accuracy": 0.9938,
+  "roc_ovr": {
+    "klasa_dodatnia": "Hunter_The_Reckoning_5e",
+    "strategia": "one-vs-rest",
+    "support": 51,
+    "zbior": "CV out-of-fold",
+    "auc": 0.9902
+  }
+}

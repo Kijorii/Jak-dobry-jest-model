@@ -1,0 +1,79 @@
+{
+  "zrodlo_bazy": "wiedza/moja_dziedzina.json",
+  "strategia_probkowania": "pelny_iloczyn_kartezjanski_dziedzin",
+  "random_state": 42,
+  "szum_etykiet": 0.0,
+  "liczba_kombinacji_calkowita": 1278,
+  "liczba_przypadkow_poprawnych": 1262,
+  "liczba_luk": 16,
+  "kolumny": {
+    "sample_id": {
+      "rola": "identyfikator_techniczny",
+      "do_X": false
+    },
+    "klimat": {
+      "rola": "cecha_wejsciowa_X",
+      "do_X": true,
+      "typ": "wybor",
+      "dziedzina": [
+        "fantasy",
+        "horror",
+        "sci-fi"
+      ]
+    },
+    "sredni_wiek": {
+      "rola": "cecha_wejsciowa_X",
+      "do_X": true,
+      "typ": "liczba",
+      "dziedzina": [
+        10,
+        80
+      ]
+    },
+    "mechanika": {
+      "rola": "cecha_wejsciowa_X",
+      "do_X": true,
+      "typ": "wybor",
+      "dziedzina": [
+        "niska",
+        "srednia",
+        "wysoka"
+      ]
+    },
+    "walka": {
+      "rola": "cecha_wejsciowa_X",
+      "do_X": true,
+      "typ": "wybor",
+      "dziedzina": [
+        "tak",
+        "nie"
+      ]
+    },
+    "system": {
+      "rola": "etykieta_y",
+      "do_X": false,
+      "liczba_klas": 15
+    },
+    "label_source": {
+      "rola": "metadane_zrodlo_etykiety",
+      "do_X": false
+    }
+  },
+  "rozklad_klas": {
+    "Pathfinder_2e": 142,
+    "Starfinder_2e": 142,
+    "Zew_Cthulhu": 130,
+    "Warhammer_FRP_4e": 126,
+    "Ten_Candles": 126,
+    "Mothership": 126,
+    "Mork_Borg": 71,
+    "FATE_Accelerated": 71,
+    "Cyberpunk_RED": 71,
+    "Obcy_Gra_Fabularna": 71,
+    "Hunter_The_Reckoning_5e": 63,
+    "Vampire_The_Masquerade_5e": 63,
+    "Monster_of_the_Week": 36,
+    "DnD_5e": 12,
+    "Lasers_and_Feelings": 12
+  }
+}
